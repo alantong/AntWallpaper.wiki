@@ -130,9 +130,8 @@
 <p>We will let You know via email and/or a prominent notice on Our Service, prior to the change becoming effective and update the &quot;Last updated&quot; date at the top of this Privacy Policy.</p>
 <p>You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
 <h1>Contact Us</h1>
-<p>If you have any questions about this Privacy Policy, You can contact us:</p>
+<p>If you have any questions about this Privacy Policy, You can contact us by email.</p>
 <ul>
-<li>By email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7c3d101d12284c121b3c13090810131317521f1311">[email&#160;protected]</a></li>
 </ul>
 </div>
 </div>
